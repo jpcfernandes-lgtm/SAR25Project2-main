@@ -1,0 +1,20 @@
+{
+  "/api": {
+    "target": "https://localhost:3043",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/api": "/api"
+    },
+    "headers": {
+      "Connection": "upgrade"
+    }
+  },
+  "/socket.io": {
+    "target": "https://localhost:3043",
+    "secure": false,
+    "changeOrigin": true,
+    "ws": true
+  }
+}
